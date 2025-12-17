@@ -1,0 +1,8 @@
+[
+{ "from": "ETH", "to": "USDC", "rate": 3500 },
+{ "from": "USDC", "to": "ETH", "rate": 0.00028 },
+{ "from": "BTC", "to": "USDC", "rate": 62000 },
+{ "from": "USDC", "to": "BTC", "rate": 0.000016 },
+{ "from": "ETH", "to": "BTC", "rate": 0.056 },
+{ "from": "BTC", "to": "ETH", "rate": 17.8 }
+]
